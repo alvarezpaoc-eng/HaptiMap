@@ -33,7 +33,7 @@ const statusStyle: Record<string, { bg: string; color: string; dot: string }> = 
 
 const navItems = [
   { label: "Dashboard",   icon: "M3 5h18M3 12h18M3 19h18",                                                                                                           href: "/dashboard",  active: true  },
-  { label: "Crear mapa",  icon: "M12 5v14M5 12h14",                                                                                                                  href: "/crear-mapa", active: false },
+  { label: "Crear mapa",  icon: "M12 5v14M5 12h14",                                                                                                                  href: "/mapa", active: false },
   { label: "Mis pedidos", icon: "M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2", href: "#",           active: false },
 ];
 
@@ -271,7 +271,7 @@ export default function DashboardPage() {
               <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><circle cx="6" cy="6" r="4.5" stroke="#94a3b8" strokeWidth="1.3" /><path d="M10 10l2.5 2.5" stroke="#94a3b8" strokeWidth="1.3" strokeLinecap="round" /></svg>
               <input value={search} onChange={(e) => setSearch(e.target.value)} placeholder="Buscar mapas..." style={{ border: "none", background: "transparent", fontSize: 13, color: "#0f172a", fontFamily: "inherit", width: 160, outline: "none" }} />
             </div>
-            <Link href="/crear-mapa" style={{ display: "inline-flex", alignItems: "center", gap: 6, fontSize: 13, fontWeight: 700, color: "white", background: "#6366f1", padding: "9px 16px", borderRadius: 10, textDecoration: "none", boxShadow: "0 2px 8px rgba(99,102,241,0.3)", whiteSpace: "nowrap" }}>
+            <Link href="/mapa" style={{ display: "inline-flex", alignItems: "center", gap: 6, fontSize: 13, fontWeight: 700, color: "white", background: "#6366f1", padding: "9px 16px", borderRadius: 10, textDecoration: "none", boxShadow: "0 2px 8px rgba(99,102,241,0.3)", whiteSpace: "nowrap" }}>
               <svg width="13" height="13" viewBox="0 0 13 13" fill="none"><path d="M6.5 1.5v10M1.5 6.5h10" stroke="white" strokeWidth="2" strokeLinecap="round" /></svg>
               Nuevo mapa
             </Link>
